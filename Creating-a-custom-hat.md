@@ -63,7 +63,7 @@ To add translations to your hat, open your model json file in notepad or any oth
 
 Below `"credit": "Username",` add
 
-```
+```json
 "lang": {
 	"en_us": "Blast Off!",
 	"en_au": "Australian Blast Off!"
@@ -79,3 +79,32 @@ Below the language stuff, add
 ```
 "rarity": "COMMON",
 ```
+If you want a different rarity, the supported rarities are
+```
+COMMON
+UNCOMMON
+RARE
+EPIC
+```
+
+## Example Json
+```json
+{
+	"credit": "Potatoboy9999",
+	"rarity": "RARE",
+	"lang": {
+		"en_us": "Blast Off!"
+	},
+	"textures": {
+		"0": "fedora:block/rocket",
+		"particle": "fedora:block/rocket"
+	},
+	"elements": [
+
+	Model stuff
+
+	]
+}
+```
+
+For more examples look [here](hats/models)
