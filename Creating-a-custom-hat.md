@@ -47,3 +47,35 @@ Place your hat model json file in the `models` folder, and your texture png file
 Run the game!
 
 ![](https://i.imgur.com/dT78lXv.png)
+
+## More stuff
+### Creator
+When you hover over your hat in the hat menu, you can see that the creator is `Made with BlockBench`.
+
+You can change this in BlockBench by going to `File > Preferences > Settings > Export > Credit Comment` and putting your username there. You can also manually change it inside the json file.
+
+![](https://i.imgur.com/70SkXD1.png)
+
+### Lang
+Right now your hat is named `fedora.hat.hatid`. That's not what we want!
+
+To add translations to your hat, open your model json file in notepad or any other text editor.
+
+Below `"credit": "Username",` add
+
+```
+"lang": {
+	"en_us": "Blast Off!",
+	"en_au": "Australian Blast Off!"
+},
+```
+
+Feel free to add as many or as few languages as you want. You can find a list of all language codes [here](https://minecraft.gamepedia.com/Language)
+
+### Rarity
+By default, all hats are common. To set your hats rarity, open your model json file in notepad or any other text editor.
+
+Below the language stuff, add
+```
+"rarity": "COMMON",
+```
