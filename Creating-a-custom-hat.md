@@ -1,9 +1,7 @@
-# Creating Custom Hats
-
-## Setup
+# Setup
 Hats are created using [BlockBench](https://blockbench.net/). It is recommended to install it, but you can also use the web app.
 
-## Creating The Model
+# Creating The Model
 1. Hats are stored as block models, so create a new `Java Block Model`
 
 ![](https://i.imgur.com/bc9AdsJ.png)
@@ -16,7 +14,7 @@ Hats are created using [BlockBench](https://blockbench.net/). It is recommended 
 
 ![](https://i.imgur.com/g8Kkc2D.png)
 
-## Textures
+# Textures
 In order for your textures to work, you have to do a few things.
 1. Right click your texture file and click `Properties`.
 
@@ -27,9 +25,9 @@ In order for your textures to work, you have to do a few things.
 
 ![](https://i.imgur.com/2i6st9e.png)
 
-## Viewing
+# Viewing
 
-### In Blockbench
+## In Blockbench
 To view your hat in blockbench, click `display` in the top right, then set the slot to `Head`.
 Then change the `Translation` & `Scale` to these values:
 
@@ -37,7 +35,7 @@ Then change the `Translation` & `Scale` to these values:
 
 You can also save that to a preset if you want.
 
-### In Game
+## In Game
 To view your hat in game, export/save your model json and texture png.
 
 Navigate to your minecraft `config` folder then open the `fedora` folder then the `hats` folder.
@@ -48,15 +46,15 @@ Run the game!
 
 ![](https://i.imgur.com/dT78lXv.png)
 
-## More stuff
-### Creator
+# More stuff
+## Creator
 When you hover over your hat in the hat menu, you can see that the creator is `Made with BlockBench`.
 
 You can change this in BlockBench by going to `File > Preferences > Settings > Export > Credit Comment` and putting your username there. You can also manually change it inside the json file.
 
 ![](https://i.imgur.com/70SkXD1.png)
 
-### Lang
+## Lang
 Right now your hat is named `fedora.hat.hatid`. That's not what we want!
 
 To add translations to your hat, open your model json file in notepad or any other text editor.
@@ -72,7 +70,7 @@ Below `"credit": "Username",` add
 
 Feel free to add as many or as few languages as you want. You can find a list of all language codes [here](https://minecraft.gamepedia.com/Language)
 
-### Rarity
+## Rarity
 By default, all hats are common. To set your hats rarity, open your model json file in notepad or any other text editor.
 
 Below the language stuff, add
@@ -87,7 +85,7 @@ RARE
 EPIC
 ```
 
-## Example Json
+# Example Json
 ```json
 {
 	"credit": "Potatoboy9999",
