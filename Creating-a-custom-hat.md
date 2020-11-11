@@ -1,6 +1,7 @@
 # Setup
 Hats are created using [BlockBench](https://blockbench.net/). It is recommended to install it, but you can also use the web app.
 
+If you have any issues, you can get support on my [discord server.](https://discord.gg/ByaVuebAPb)
 # Creating The Model
 1. Hats are stored as block models, so create a new `Java Block Model`
 
@@ -106,3 +107,5 @@ EPIC
 ```
 
 For more examples look [here](https://github.com/PotatoPresident/Fedora/tree/master/hats/models)
+
+Want to add your cool new hat to the mod, read more [here](https://github.com/PotatoPresident/Fedora/wiki/Submitting-a-Hat)
