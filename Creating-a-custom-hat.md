@@ -10,7 +10,7 @@ Hats are created using [BlockBench](https://blockbench.net/). It is recommended 
 
 ![](https://i.imgur.com/BH6yci8.png)
 
-3. Create the model and textures, tutorials on how to use blockbench can be found online
+3. Create the model and textures, tutorials on how to use blockbench can be found online. [Here is a decent one I found](https://youtu.be/aaJ8XgMAOno?t=109)
 
 ![](https://i.imgur.com/g8Kkc2D.png)
 
