@@ -8,7 +8,7 @@ Hats are created using [BlockBench](https://blockbench.net/). It is recommended 
 
 2. Name the file in all lowercase without any spaces. This will be the hats ID
 
-![](https://i.imgur.com/BH6yci8.png)
+![](https://i.imgur.com/h5M4Msp.png)
 
 3. Create the model and textures, tutorials on how to use blockbench can be found online. [Here is a decent one I found](https://youtu.be/aaJ8XgMAOno?t=109)
 
