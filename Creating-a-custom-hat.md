@@ -67,7 +67,7 @@ Below `"credit": "Username",` add
 },
 ```
 
-Feel free to add as many or as few languages as you want. You can find a list of all language codes [here](https://minecraft.gamepedia.com/Language)
+Feel free to add as many or as few languages as you want. You can find a list of all language codes [here](https://minecraft.gamepedia.com/Language#Available_languages)
 
 ## Rarity
 By default, all hats are common. To set your hats rarity, open your model json file in notepad or any other text editor.
