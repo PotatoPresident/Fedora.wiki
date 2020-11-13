@@ -29,7 +29,7 @@ In order for your textures to work, you have to do a few things.
 # Aligning and Testing
 To view your hat in blockbench, click `display` in the top right, then set the slot to `Head`.
 
-Your hat may not be in the spot you want it to be. Simply adjust the rotation, translation, and scale on the left side until it's in a position your happy with.
+Your hat may not be in the spot you want it to be. Simply adjust the rotation, translation, and scale on the left side until it's in a position your happy with. That's how it will appear in game.
 
 ![](https://i.imgur.com/yeDuJqE.png)
 
