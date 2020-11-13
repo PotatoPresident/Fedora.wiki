@@ -19,24 +19,22 @@ If you have any issues, you can get support on my [discord server.](https://disc
 In order for your textures to work, you have to do a few things.
 1. Right click your texture file and click `Properties`.
 
-![](https://i.imgur.com/11qVi0G.png)
+![](https://i.imgur.com/lO2I2Us.png)
 
 2. Set the `Folder` to `block`
 3. Set the `Namespace` to `fedora`
 
-![](https://i.imgur.com/2i6st9e.png)
+![](https://i.imgur.com/HUIw8qI.png
 
-# Viewing
-
-## In Blockbench
+# Aligning and Testing
 To view your hat in blockbench, click `display` in the top right, then set the slot to `Head`.
-Then change the `Translation` & `Scale` to these values:
 
-![](https://i.imgur.com/3lRWkcj.png)
+Your hat may not be in the spot you want it to be. Simply adjust the rotation, translation, and scale on the left side until it's in a position your happy with.
 
-You can also save that to a preset if you want.
+![](https://i.imgur.com/yeDuJqE.png)
 
-## In Game
+# Viewing In Game
+
 To view your hat in game, export/save your model json and texture png.
 
 Navigate to your minecraft `config` folder then open the `fedora` folder then the `hats` folder.
@@ -47,7 +45,7 @@ Run the game!
 
 ![](https://i.imgur.com/dT78lXv.png)
 
-# More stuff
+# Finishing Touches
 ## Creator
 When you hover over your hat in the hat menu, you can see that the creator is `Made with BlockBench`.
 
