@@ -24,7 +24,7 @@ In order for your textures to work, you have to do a few things.
 2. Set the `Folder` to `block`
 3. Set the `Namespace` to `fedora`
 
-![](https://i.imgur.com/HUIw8qI.png
+![](https://i.imgur.com/HUIw8qI.png)
 
 # Aligning and Testing
 To view your hat in blockbench, click `display` in the top right, then set the slot to `Head`.
