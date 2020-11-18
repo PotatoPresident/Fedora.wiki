@@ -84,6 +84,16 @@ RARE
 EPIC
 ```
 
+
+## Translucent Textures
+If your hat uses any partially transparent textures, you have to mark it as such. 
+
+Once again, open your model json file in notepad or any other text editor. Add this below rarity
+```
+"translucent": true,
+```
+If you don't need translucent textures, set it to false or just leave this line out entirely.
+
 # Example Json
 ```json
 {
