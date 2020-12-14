@@ -94,6 +94,13 @@ Once again, open your model json file in notepad or any other text editor. Add t
 ```
 If you don't need translucent textures, set it to false or just leave this line out entirely.
 
+## Ignore Helmet
+By default, hats automatically shift up when you put on a helmet. If you have something like goggles that you don't want to move when you equip a helmet, add this line to your model json.
+```
+"ignoreHelmet": true,
+```
+If you want it to move with the helmet, set it to false or just leave this line out entirely.
+
 # Example Json
 ```json
 {
